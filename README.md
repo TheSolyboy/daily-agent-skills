@@ -18,6 +18,7 @@ Each folder has a `SKILL.md` you can drop into your agent's skills folder, plus 
 | 10 | [Unslop](day-10-unslop) | Turns vibecoded, AI-looking UI into a designed interface |
 | 11 | [Teardown](day-11-teardown) | Turns any machine into a 3D simulator you can take apart |
 | 12 | [Grill Me](day-12-grill-me) | Your agent interviews you about your plan and writes every answer down |
+| 13 | [Answer Me With HTML](day-13-answer-me-with-html) | Your agent answers hard questions with one readable HTML page instead of a wall of text |
 
 New one every day. Posted on X: [@soly_nex](https://x.com/soly_nex)
 
