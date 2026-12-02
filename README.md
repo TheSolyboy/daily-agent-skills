@@ -19,6 +19,7 @@ Each folder has a `SKILL.md` you can drop into your agent's skills folder, plus 
 | 11 | [Teardown](day-11-teardown) | Turns any machine into a 3D simulator you can take apart |
 | 12 | [Grill Me](day-12-grill-me) | Your agent interviews you about your plan and writes every answer down |
 | 13 | [Answer Me With HTML](day-13-answer-me-with-html) | Your agent answers hard questions with one readable HTML page instead of a wall of text |
+| 14 | [Be Ambitious](day-14-be-ambitious) | Your agent finds the goal behind your prompt and aims at that instead |
 
 New one every day. Posted on X: [@soly_nex](https://x.com/soly_nex)
 
