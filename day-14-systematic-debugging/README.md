@@ -1,4 +1,4 @@
-# Day 15: Systematic Debugging
+# Day 14: Systematic Debugging
 
 ![Systematic Debugging](banner.png)
 
